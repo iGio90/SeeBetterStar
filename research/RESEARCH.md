@@ -22,6 +22,8 @@ Giovanni set the goals, made the decisions and stood beside the telescope.
 
 - **The owners of the eleven community telescopes** and everyone who keeps the shared drive going.
 - **Everyone who let their AI assistant join in**: measuring, checking our numbers and finding our mistakes.
+- **David**, for finding the same period independently and for logging the axis.
+- **Kai**, for running the correction on four telescopes and reporting it in public.
 
 ## Abstract
 
@@ -33,7 +35,7 @@ In EQ mode, the stars in Seestar pictures drift in a slow, regular wave along ri
 | S50 Pro | 484 s | **968 s** | 948 to 1,018 s in 26 sessions on one telescope, 925 to 1,053 s in 15 of 19 sessions on ours, 968 s on a third; 789 and 869 s on a fourth |
 | S30, S30 Pro | 798 s | 1,596 s | within 5 % of two turns in 4 of 12 sessions and of one turn in 5, 5 telescopes |
 
-On the sky the wave moves the stars to each side by 27 to 72 arcseconds (″) on the three S50s, 3 to 14″ on the S50 Pros and 8 to 55″ on the S30 family. On the S50 and S50 Pro it can be predicted: with the starting point from the first 35 minutes and the size from the telescope's other sessions, it took away part of the later motion in all 11 S50 sessions and in 45 of 47 S50 Pro sessions.
+On the sky the wave moves the stars to each side by 27 to 72 arcseconds (″) on the three S50s, 3 to 14″ on the S50 Pros and 8 to 55″ on the S30 family. On the S50 and S50 Pro it can be predicted: with the starting point from the first 35 minutes and the size from the telescope's other sessions, it took away part of the later motion in all 11 S50 sessions and in 45 of 47 S50 Pro sessions. On the S30 family, predicting it does not work reliably yet: the predicted wave took away part of the later motion in 1 of 5 sessions on one telescope and in 3 of 4 on another (section 4.7).
 
 Small moves of the mount made stars rounder. In one night on our S50 Pro, blocks with corrections for drift and wave had stars stretched 24 % less than blocks without in the first half (4 of 4 pairs) and 17 % less in the second (3 of 4). Only the first half met our rule for a "yes". The telescope also refused fewer frames: 12 of 64 instead of 25 of 64.
 
@@ -327,6 +329,8 @@ These three frames are all we have of this field at this length. One guided fram
 
 In 16 guided frames of the Owl field, stars were typically 1.2 times as long as wide, from 1.08 in the best frame to 1.69 in the worst. The stack leaves out the two frames with the longest stars, 1.59 and 1.69. Two more guided tries gave no usable frame: one on the Owl field and an earlier one on NGC 2903.
 
+By another, stricter measure, which takes only lone stars that are not overexposed and fits its window to the shape of the stars instead of a tight box, the stars are mostly longer: in the Owl frames about 1.3 in the middle and 2.5 in the worst instead of 1.2 and 1.69, and on NGC 2903 1.15 guided against 2.56 and 2.13 without guiding, instead of 1.10 against 1.85 and 1.61.
+
 Only the single frames and the plain stack show what guiding did. BlurXTerminator makes stars smaller and rounder by itself.
 
 ## 5. The correction
@@ -348,3 +352,15 @@ $$\hat x(t) = \left[w(\theta(t)) - w(\theta(t_0))\right]\cos\delta + s\,(t-t_0)$
 - Stay on one target for three hours or more, with 20 to 60 s frames. No dithering is best.
 - Tell us the model, and whether you moved, parked or realigned the telescope between nights.
 - Several nights in a row are the most useful, because they show when the starting point changes.
+
+## 7. Results from others
+
+These are reports from others about their own telescopes. We have not checked them, and they count in no sigma.
+
+**David** found the wave independently in their own M 78 frames. David reports a period of **967.5 s**, against 968.1 s from the gears of the S50 Pro, and a size of about ±29″, about twice our largest S50 Pro value. The wave of about 8 minutes was much weaker. Dithering was on in those frames. David also logged the motor axis and reports that it ran steadily at 15.04″ per second, the speed of the sky. We draw no conclusion from that: an even motor count is no proof of an even axis.
+
+**Kai** wrote in a public post on 31 December 2026 that they "confirmed [the] technique of Seestar periodic error correction". Kai changed their own version of the control software ALP so that it controls four telescopes at once from one Raspberry Pi 5, all with the correction: an S50, an S30, an S30 Pro and an S50 Pro. In Kai's words, "one can use a measured and stored periodic error for each scope, and apply a correction to it during your normal live collection".
+
+The post shows two 120 s frames of Algol, one without and one with the correction. It does not say which telescope took them. One pair of frames is an example and no proof.
+
+The post names an S30 and an S30 Pro as running with the correction, but gives no numbers for them. Our own finding stands apart from this: on the S30 family, our prediction of the wave does not work reliably yet (section 4.7).

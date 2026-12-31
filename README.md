@@ -29,7 +29,9 @@ Sigma says how rarely chance alone, as we model it, would give a result at least
 | The wave follows the gears, S30 and S30 Pro | 3.9 sigma | 5 |
 | Correcting it makes stars rounder | 2.4 sigma, one night on one S50 Pro | 5 |
 
-So far we have tested the correction on one telescope, our own S50 Pro.
+So far we ourselves have tested the correction on one telescope, our own S50 Pro. Apart from that, Kai reports in public that it runs on an S50, an S30, an S30 Pro and an S50 Pro. We have not checked this, and it does not count in the table. Others report on their own telescopes: [results from others](research/RESEARCH.md#7-results-from-others).
+
+On the S30 family, our prediction of the wave does not work reliably yet: it took away part of the motion in 1 of 5 sessions on one telescope and in 3 of 4 on another. Kai's post names an S30 and an S30 Pro, but gives no numbers for them.
 
 New measurements update the research. Every update is reviewed before it is published here.
 

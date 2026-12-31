@@ -305,7 +305,7 @@ P2's 26 sessions are 18 nights, and 18 of 18 is 4.5 sigma against a chance of on
 
 ### 4.8 Single frames of 300 s
 
-On 30 December 2026 we took single frames of 298 s with our S50 Pro, labelled 300 s in the figures. RA was corrected by the known wave and the drift with a small move every 30 s, declination by the drift.
+On 30 December 2026 we took single frames of 298 s with our S50 Pro. A normal Seestar cannot do this: we changed the software on our own telescope and slowed the clock of its sensor 2.5 times. We do not publish how, because it is not needed for the correction and could go wrong on other telescopes. The 298 s frames are labelled 300 s in the figures. RA was corrected by the known wave and the drift with a small move every 30 s, declination by the drift.
 
 ![The galaxy NGC 2903 in one 300 s frame without and with guiding](figure-4-guided-300s.jpg)
 

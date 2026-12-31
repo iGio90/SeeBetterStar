@@ -2,7 +2,7 @@
 
 Giovanni "iGio90" Rocca and the Seestar community. Version of 31 December 2026.
 
-**Status: experimental.** The data are still growing. The main claims stand at 2.4 to 4.5 sigma; the goal is 5.
+**Status: experimental.** The data are still growing. The claims on the front page stand at 2.4 to 4.2 sigma: 3.3 to 4.2 for "the wave follows the gears", by model, and 2.4 for "correcting it makes stars rounder". That two S50s differ in the size of their wave stands at 5.2 sigma. The goal is 5 for each main claim.
 
 This is independent work. It is not affiliated with or endorsed by ZWO.
 
@@ -14,7 +14,7 @@ This is independent work. It is not affiliated with or endorsed by ZWO.
 
 **How the work was done.** Giovanni built a harness in which AI models work as a team, each with its own role: Claude Mythos and Claude Opus 5.6 by Anthropic, and GPT and Gemini models by OpenAI and Google. They read the firmware, wrote the code, designed the tests, made the measurements and argued about the results.
 
-They do not chat freely. The harness gives out the tasks, passes on the results and keeps the evidence. A plan is reviewed by models of different makers before work starts, and the result is reviewed again before it counts. A claim needs a source: a line of code, a log or a measurement. For the important tests, the rule for a "yes" was written down before anyone knew the result. Several of our own results did not survive this. For the main claims we now set the bar where physics sets it for a discovery: five sigma, less than one chance in a million that luck alone gives such a result.
+They do not chat freely. The harness gives out the tasks, passes on the results and keeps the evidence. A plan is reviewed by models of different makers before work starts, and the result is reviewed again before it counts. A claim needs a source: a line of code, a log or a measurement. For the important tests, the rule for a "yes" was written down before anyone knew the result. Several of our own results did not survive this. For the main claims we now set the bar where physics sets it for a discovery: five sigma. That means chance alone, as we model it, would give a result at least this strong only about once in 3.5 million times. It is not the chance that we are wrong.
 
 Giovanni set the goals, made the decisions and stood beside the telescope.
 
@@ -157,7 +157,15 @@ Along declination the wave of two motor turns is only 1 % of its size along RA o
 | C2 | 5 | 595 to 597 s | 595.4 ± 0.2 s | 78 to 87″ |
 | C3 | 2 | 598 and 599 s | 598.7 s | 82 and 84″ |
 
-All three telescopes lie within 2 % of two motor turns; C2 runs 0.5 % short of them. By chance a period between 150 and 2,000 s falls so near in 1.5 % of cases; for three out of three that is 4.5 sigma. (Sigma says how unlikely chance is: 3 sigma is 1 in 740, 5 sigma 1 in 3.5 million.)
+All three telescopes lie within 2 % of two motor turns; C2 runs 0.5 % short of them. How easily could that be luck? We give the answer in sigma. It says how rarely chance alone, as we model it, would give a result at least this strong: 3 sigma is about 1 in 740, 5 sigma about 1 in 3.5 million. It is not the chance that we are wrong.
+
+At first we took all periods between 150 and 2,000 s as equally likely. Then a period falls so near by chance in 1.5 % of cases, and three out of three is 4.5 sigma. An outside reader pointed out that this is only an assumption: real data have noise that hangs together from frame to frame, dithers, drift and gaps, and these can make some periods more likely than others. So we now also count with made-up sessions. Each keeps the real frame times and the real cuts at dithers and pauses, and goes through the same search, which takes out drift. There are three kinds:
+
+- **The session's own noise.** We fit it to the real session twice: with the wave taken out, and with the wave left in as if it were noise.
+- **Plain slow wandering,** in three fixed speeds.
+- **An unrelated wave.** To the session's own noise we add a wave as large as the real one, at a random period that has nothing to do with the gears.
+
+For each telescope we made 10,000 sets of each kind and counted how often the strongest period fell within the same 2 %. The largest share counts, and never less than the old 1.5 %. It is 3.1 % for C1, 2.4 % for C2 and 1.5 % for C3. For three out of three that is **4.2 sigma, instead of 4.5**. This is a check made after the fact: we already knew the periods when we made it.
 
 **S50 Pro**
 
@@ -169,7 +177,7 @@ All three telescopes lie within 2 % of two motor turns; C2 runs 0.5 % short of t
 | P4 | 2 | 789 and 869 s | 784 s | 6 ± 6 and 8 ± 6″ |
 | P1, ours | 19 in autumn | 925 to 1,053 s in 15; 478 and 482 s, one motor turn, in 2; 393 and 769 s in 2 | 964.7 ± 4.9 s | 4 to 15″, mean 10.3 ± 0.7″; at one motor turn mean 4.3″ |
 
-Three of four telescopes lie within 2 % of two motor turns: 4.2 sigma, counted in the same way.
+Three of four telescopes lie within 2 % of two motor turns. Counted in the same way, the largest shares are 4.3 to 6.0 %, and the result is **3.3 sigma, instead of 4.2** with all periods equally likely.
 
 Most of P1's sessions lasted only 66 to 125 minutes, four to eight waves, and on the sky its wave is only 3 to 8″. P4's two sessions lasted 2.0 and 1.4 hours.
 
@@ -183,11 +191,31 @@ Most of P1's sessions lasted only 66 to 125 minutes, four to eight waves, and on
 | T4 | S30 Pro | 1 | 809 s | 809 s | 34 ± 6″ / 14″ |
 | T5 | S30 | 4 | 1,532, 829, 805 and 497 s | 816 s | 14 to 28″, each ± 7 to 11″ / 10 to 20″ |
 
-The errors at one motor turn are 2 to 5″. Within 5 %, four of twelve sessions show two motor turns best and five show one turn. Taken together, the sessions of each of the five telescopes give one or two motor turns: 4.5 sigma, counted as above with two places to hit.
+The errors at one motor turn are 2 to 5″. Within 5 %, four of twelve sessions show two motor turns best and five show one turn. Taken together, the sessions of each of the five telescopes give one or two motor turns. Counted in the same way, within 5 % and with two places to hit, the largest shares are 12.4 to 15.0 %, and the result is **3.9 sigma, instead of 4.5** with all periods equally likely.
+
+**If the telescopes are not independent**
+
+These sigmas take the telescopes as independent of each other. Suppose one cause that has nothing to do with the gears moved all telescopes of a model alike. Then each model counts only once, and 1.9 sigma is left for the S50, 1.6 for the S50 Pro and 1.0 for the S30 family. The three models together, each counted once, give 3.5 sigma; this still takes the models as independent. One thing speaks against such a cause: the period follows the gear numbers from model to model, 598 s with N = 288, 968 s with 178, and 798 or 1,596 s with 108.
+
+**How strong the waves are**
+
+The sigmas above ask only where the strongest period lies, not how strong the wave is. So we also counted how often noise alone, at any period, gave a wave at least as strong as the measured one. We tried rough and smooth noise and give the larger share. Out of 10,000 made-up sets of each kind for each telescope:
+
+| Telescope | Noise fitted with the wave taken out | Noise fitted with the wave left in |
+|---|---|---|
+| C1, C2, C3, P1, P2, T3 | none of 10,000 | none of 10,000 |
+| T2 | 0.01 % | 0.03 % |
+| T5 | 0.02 % | 0.05 % |
+| T1 | 0.42 % | 0.44 % |
+| P3 | 1.9 % | 2.6 % |
+| P4 | 5.1 % | 5.8 % |
+| T4 | 40 % | 47 % |
+
+T4's wave is no stronger than its noise could make by itself, and the waves of P3 and P4 are weak. T4 and P3 still count as hits above, because there only the period decides.
 
 ### 4.3 The size differs from telescope to telescope
 
-Two S50s can differ by more than a factor of two: C1 has 35.2 ± 1.5″ and C2 82.0 ± 1.8″, a difference of 5.2 sigma. The errors come from the scatter between sessions. The S50s have 32 to 87″, the S50 Pros 4 to 16″ and the S30 family 8 to 60″.
+Two S50s can differ by more than a factor of two: C1 has 35.2 ± 1.5″ and C2 82.0 ± 1.8″, a difference of 5.2 sigma. The errors come from the scatter between sessions. This number is a t test between the sessions of the two telescopes, so it does not rest on how likely each period is. The S50s have 32 to 87″, the S50 Pros 4 to 16″ and the S30 family 8 to 60″.
 
 We measured every size in a second way, from the moves between neighbouring frames alone, without offsets. For C1, C2, C3, P1 and P2 the two ways agree within 2 % on average, for the others within 12 %.
 
@@ -287,6 +315,8 @@ On 30 December 2026 we took single frames of 298 s with our S50 Pro, labelled 30
 | **Guided** | **1.10** |
 | Without guiding, after | 1.61 |
 
+These three frames are all we have of this field at this length. One guided frame against two without guiding is an example and no proof. It is counted in no sigma.
+
 ![The same stars close up](figure-5-stars.jpg)
 
 *Figure 5. Top: the same stars of the NGC 2903 field, guided and without guiding. Bottom: the Owl Nebula field, guided: one frame, the stack, and the stack after BlurXTerminator and NoiseXTerminator. The brightness is scaled for each star.*
@@ -295,7 +325,9 @@ On 30 December 2026 we took single frames of 298 s with our S50 Pro, labelled 30
 
 *Figure 6. The Owl Nebula (M 97) and M 108, all frames guided: one frame, 14 frames stacked, and the stack after BlurXTerminator and NoiseXTerminator.*
 
-In 16 guided frames of the Owl field, stars were typically 1.2 times as long as wide, from 1.08 in the best frame to 1.69 in the worst.
+In 16 guided frames of the Owl field, stars were typically 1.2 times as long as wide, from 1.08 in the best frame to 1.69 in the worst. The stack leaves out the two frames with the longest stars, 1.59 and 1.69. Two more guided tries gave no usable frame: one on the Owl field and an earlier one on NGC 2903.
+
+Only the single frames and the plain stack show what guiding did. BlurXTerminator makes stars smaller and rounder by itself.
 
 ## 5. The correction
 

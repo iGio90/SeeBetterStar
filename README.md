@@ -20,14 +20,16 @@ How we found the wave, the math, and the results on 12 telescopes: **[read the r
 
 ## Where we are
 
-5 sigma means less than one chance in a million that luck alone gives the result.
+Sigma says how rarely chance alone, as we model it, would give a result at least this strong. At 5 sigma that is about 1 in 3.5 million. It is not the chance that we are wrong.
 
 | Claim | Now | Goal |
 |---|---|---|
-| The wave follows the gears, S50 | 4.5 sigma | 5 |
-| The wave follows the gears, S50 Pro | 4.2 sigma | 5 |
-| The wave follows the gears, S30 and S30 Pro | 4.5 sigma | 5 |
+| The wave follows the gears, S50 | 4.2 sigma | 5 |
+| The wave follows the gears, S50 Pro | 3.3 sigma | 5 |
+| The wave follows the gears, S30 and S30 Pro | 3.9 sigma | 5 |
 | Correcting it makes stars rounder | 2.4 sigma, one night on one S50 Pro | 5 |
+
+So far we have tested the correction on one telescope, our own S50 Pro.
 
 New measurements update the research. Every update is reviewed before it is published here.
 

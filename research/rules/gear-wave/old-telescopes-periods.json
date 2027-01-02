@@ -1,0 +1,77 @@
+{
+ "what": "Periods of the first telescopes in seconds, cut from old-telescopes.json: for each telescope and for two groups the strongest period from 150 to 2,400 s (best), the best one near two motor turns (near), and two motor turns by the gears (gears).",
+ "cut": "Left out: the parts 'sessions' and 'drag', and in each entry of 'joint' the number of sessions (n) and the error of near (err).",
+ "sha256 of old-telescopes.json": "cf8a8d663a5076e5b8b12fae3ce308082af4605f2fea752ef6ad60ebb489fa0c",
+ "joint": {
+  "C1": {
+   "best": 598.3376441096151,
+   "near": 597.913034201389,
+   "gears": 598.3618055555556
+  },
+  "C2": {
+   "best": 595.0267367038227,
+   "near": 595.369996527778,
+   "gears": 598.3618055555556
+  },
+  "C3": {
+   "best": 598.3376441096151,
+   "near": 598.6609864583335,
+   "gears": 598.3618055555556
+  },
+  "S50, all": {
+   "best": 597.2319663665776,
+   "near": 597.0154914930556,
+   "gears": 598.3618055555556
+  },
+  "P1": {
+   "best": 964.2577290756498,
+   "near": 964.7474792134832,
+   "gears": 968.1359550561798
+  },
+  "P2": {
+   "best": 966.0428952583595,
+   "near": 966.9257851123596,
+   "gears": 968.1359550561798
+  },
+  "P3": {
+   "best": 967.8313663855926,
+   "near": 967.8939210674158,
+   "gears": 968.1359550561798
+  },
+  "P4": {
+   "best": 783.8365758006852,
+   "near": 890.6850786516854,
+   "gears": 968.1359550561798
+  },
+  "T1": {
+   "best": 776.6209717949291,
+   "near": 1514.254275925926,
+   "gears": 1595.6314814814816
+  },
+  "T2": {
+   "best": 1562.6070405386486,
+   "near": 1562.9210361111113,
+   "gears": 1595.6314814814816
+  },
+  "T3": {
+   "best": 1618.497892036917,
+   "near": 1618.768137962963,
+   "gears": 1595.6314814814816
+  },
+  "T4": {
+   "best": 808.8748306370045,
+   "near": 1529.01386712963,
+   "gears": 1595.6314814814816
+  },
+  "T5": {
+   "best": 816.3901060159448,
+   "near": 1530.210590740741,
+   "gears": 1595.6314814814816
+  },
+  "S30 family": {
+   "best": 1612.5217223714867,
+   "near": 1612.7845199074077,
+   "gears": 1595.6314814814816
+  }
+ }
+}

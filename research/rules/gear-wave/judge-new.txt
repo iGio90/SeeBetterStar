@@ -1,0 +1,57 @@
+
+## S50: two motor turns 598.4 s, within 2%
+  C11: 1 sessions, strongest period 592.8 s: shows it | each session 593 | declination 303 s
+  C12: 3 sessions, strongest period 599.4 s: shows it | each session 598, 602, 599 | declination 280 s
+  C13: 2 sessions, strongest period 600.6 s: shows it | each session 601, 591 | declination 591 s
+  C1: chance by luck 0.0260 (all periods alike 0.0154; made-up wandering 0.0240, 0.0260, 0.0190)
+  C2: chance by luck 0.0290 (all periods alike 0.0154; made-up wandering 0.0120, 0.0290, 0.0130)
+  C3: chance by luck 0.0154 (all periods alike 0.0154; made-up wandering 0.0130, 0.0160, 0.0110)
+  C11: chance by luck 0.0154 (all periods alike 0.0154; made-up wandering 0.0070, 0.0160, 0.0070)
+  C12: chance by luck 0.0154 (all periods alike 0.0154; made-up wandering 0.0100, 0.0120, 0.0150)
+  C13: chance by luck 0.0154 (all periods alike 0.0154; made-up wandering 0.0130, 0.0150, 0.0140)
+  old alone                      3 of 3 telescopes, chance 1.2e-05 = 4.2 sigma
+  NEW ALONE                      3 of 3 telescopes, chance 3.7e-06 = 4.5 sigma
+  VERDICT, old and new           6 of 6 telescopes, chance 4.3e-11 = 6.5 sigma
+  5 sigma REACHED
+  all periods alike, within 2%   6 of 6 telescopes, chance 1.4e-11 = 6.7 sigma
+  all periods alike, within 3%   6 of 6 telescopes, chance 1.5e-10 = 6.3 sigma
+  all periods alike, within 5%   6 of 6 telescopes, chance 3.3e-09 = 5.8 sigma
+
+## S50 Pro: two motor turns 968.1 s, within 2%
+  P5: 8 sessions, strongest period 964.3 s: shows it | each session 964, 966, 966, 962, 959, 968, 955, 964 | declination 928 s
+  P1: chance by luck 0.0154 (all periods alike 0.0154; made-up wandering 0.0040, 0.0000, 0.0000)
+  P2: chance by luck 0.0710 (all periods alike 0.0154; made-up wandering 0.0710, 0.0320, 0.0190)
+  P3: chance by luck 0.0300 (all periods alike 0.0154; made-up wandering 0.0260, 0.0300, 0.0210)
+  P4: chance by luck 0.0360 (all periods alike 0.0154; made-up wandering 0.0360, 0.0310, 0.0210)
+  P5: chance by luck 0.0380 (all periods alike 0.0154; made-up wandering 0.0380, 0.0360, 0.0310)
+  old alone                      3 of 4 telescopes, chance 1.6e-04 = 3.6 sigma
+  NEW ALONE                      1 of 1 telescopes, chance 3.8e-02 = 1.8 sigma
+  VERDICT, old and new           4 of 5 telescopes, chance 7.3e-06 = 4.3 sigma
+  5 sigma NOT reached
+  all periods alike, within 2%   4 of 5 telescopes, chance 2.8e-07 = 5.0 sigma
+  all periods alike, within 3%   4 of 5 telescopes, chance 1.4e-06 = 4.7 sigma
+  all periods alike, within 5%   4 of 5 telescopes, chance 1.1e-05 = 4.2 sigma
+
+## S30 family: two motor turns 1595.6 s or one, 797.8 s, within 5%
+  T6: 7 sessions, strongest period 1588.8 s: shows it | each session 307, 760, 507, 1812, 1586, 1595, 1574 | declination 1765 s
+  T7: 7 sessions, strongest period 1603.6 s: shows it | each session 1534, 1613, 1604, 1610, 1598, 1586, 1618 | declination 1740 s
+  T8: 9 sessions, strongest period 1600.6 s: shows it | each session 1604, 1613, 1610, 1577, 1574, 1601, 1607, 1604, 1601 | declination 1383 s
+  T9: 6 sessions, strongest period 1627.5 s: shows it | each session 1624, 1649, 1595, 588, 1658, 1661 | declination 2343 s
+  T11: 1 sessions, strongest period 515.1 s: DOES NOT show it | each session 515 | declination 224 s
+  T1: chance by luck 0.0773 (all periods alike 0.0773; made-up wandering 0.0330, 0.0480, 0.0480)
+  T2: chance by luck 0.0773 (all periods alike 0.0773; made-up wandering 0.0330, 0.0500, 0.0470)
+  T3: chance by luck 0.1060 (all periods alike 0.0773; made-up wandering 0.1060, 0.1030, 0.1050)
+  T4: chance by luck 0.0773 (all periods alike 0.0773; made-up wandering 0.0510, 0.0500, 0.0450)
+  T5: chance by luck 0.1150 (all periods alike 0.0773; made-up wandering 0.1030, 0.1150, 0.0870)
+  T6: chance by luck 0.1190 (all periods alike 0.0773; made-up wandering 0.1110, 0.1190, 0.1080)
+  T7: chance by luck 0.1230 (all periods alike 0.0773; made-up wandering 0.1230, 0.1190, 0.1090)
+  T8: chance by luck 0.0773 (all periods alike 0.0773; made-up wandering 0.0260, 0.0640, 0.0560)
+  T9: chance by luck 0.1370 (all periods alike 0.0773; made-up wandering 0.1090, 0.1370, 0.1140)
+  T11: chance by luck 0.0773 (all periods alike 0.0773; made-up wandering 0.0440, 0.0420, 0.0470)
+  old alone                      5 of 5 telescopes, chance 5.6e-06 = 4.4 sigma
+  NEW ALONE                      4 of 5 telescopes, chance 5.5e-04 = 3.3 sigma
+  VERDICT, old and new           9 of 10 telescopes, chance 6.6e-09 = 5.7 sigma
+  5 sigma REACHED
+  all periods alike, within 2%   6 of 10 telescopes, chance 1.6e-07 = 5.1 sigma
+  all periods alike, within 3%   9 of 10 telescopes, chance 9.4e-12 = 6.7 sigma
+  all periods alike, within 5%   9 of 10 telescopes, chance 9.1e-10 = 6.0 sigma
